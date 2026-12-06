@@ -18,13 +18,3 @@ GitHub-ready collection of Verilog solutions for the exercises visible in the su
 
 The screenshots show exercise titles, not the full problem statements or port declarations. Several HDLBits exercises have strict, exercise-specific port names and widths. Where a screenshot did not expose the specification, the source file contains a representative implementation based on the exercise title; verify its interface against the corresponding HDLBits statement before submitting it. In particular, review `declaring_wires.v`, the vector replication exercises, module hierarchy exercises, procedures, and the gate-level circuit exercises.
 
-## Upload to GitHub
-
-1. Create a new empty repository on GitHub.
-2. Extract this ZIP file.
-3. Upload the extracted folders and `README.md` (not the ZIP itself, if you want GitHub to display the source tree).
-4. Commit the files.
-
-## Compile locally
-
-Example with Icarus Verilog: `iverilog -g2012 -s top_module path/to/file.v`.
