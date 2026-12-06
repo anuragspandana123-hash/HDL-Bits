@@ -1,0 +1,1 @@
+module top_module(input [2:0] sel, input [3:0] a,b,c,d,e,f, output reg [3:0] out); always @(*) begin out=4'b0000; case(sel) 0:out=a; 1:out=b; 2:out=c; 3:out=d; 4:out=e; 5:out=f; default:out=4'b0000; endcase end endmodule
