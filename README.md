@@ -1,6 +1,6 @@
 # HDLBits Verilog Solutions
 
-GitHub-ready collection of Verilog solutions for the exercises visible in the supplied screenshots. Each exercise is stored in its own `.v` file. Most files use the HDLBits convention `module top_module(...)`.
+GitHub- Verilog solutions for problems in HDL bits
 
 ## Folders
 
